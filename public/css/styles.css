@@ -259,7 +259,6 @@ img {
 
 .hero-inner {
   display: flex;
-  flex-direction: column;
   align-items: center;
   gap: 56px;
 }
@@ -280,7 +279,7 @@ img {
 }
 
 .hero-media {
-  width: 100%;
+  width: 600px;
   flex-shrink: 0;
 }
 
@@ -815,6 +814,10 @@ img {
   .site-header--home .nav-links .btn {
     background: transparent;
     color: #e2672f;
+  }
+
+  .hero-media {
+    width: 100%;
   }
 }
 
