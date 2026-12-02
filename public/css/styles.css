@@ -21,7 +21,12 @@
 
 body {
   margin: 0;
-  font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  font-family:
+    "Inter",
+    -apple-system,
+    BlinkMacSystemFont,
+    "Segoe UI",
+    sans-serif;
   font-weight: 400;
   font-size: 17px;
   line-height: 1.6;
@@ -159,7 +164,17 @@ img {
   width: 34px;
   height: 34px;
   border-radius: 10px;
-  background: linear-gradient(135deg, var(--orange) 0%, var(--orange) 50%, var(--ink) 50%, var(--ink) 100%);
+  background: linear-gradient(
+    135deg,
+    var(--orange) 0%,
+    var(--orange) 50%,
+    var(--ink) 50%,
+    var(--ink) 100%
+  );
+}
+
+.menu-toggle {
+  display: none;
 }
 
 .nav-links {
@@ -178,7 +193,7 @@ img {
 }
 
 .nav-links a:hover,
-.nav-links a[aria-current='page'] {
+.nav-links a[aria-current="page"] {
   color: var(--orange-dark);
 }
 
@@ -193,7 +208,13 @@ img {
 }
 
 .site-header--home .logo-mark {
-  background: linear-gradient(135deg, var(--orange) 0%, var(--orange) 50%, var(--white) 50%, var(--white) 100%);
+  background: linear-gradient(
+    135deg,
+    var(--orange) 0%,
+    var(--orange) 50%,
+    var(--white) 50%,
+    var(--white) 100%
+  );
 }
 
 .site-header--home .container {
@@ -339,7 +360,7 @@ img {
 }
 
 .check-list li::before {
-  content: '';
+  content: "";
   position: absolute;
   left: 0;
   top: 6px;
@@ -458,7 +479,7 @@ img {
 }
 
 .icon-dot::after {
-  content: '';
+  content: "";
   position: absolute;
   inset: 13px;
   border-radius: 50%;
@@ -746,6 +767,60 @@ img {
   padding-top: 24px;
 }
 
+@media (max-width: 990px) {
+  .hero {
+    padding: 0px 0px 30px;
+  }
+
+  .hero-inner {
+    flex-direction: column-reverse;
+  }
+  .menu-toggle {
+    display: block;
+  }
+
+  .site-header--home .nav-links {
+    display: none;
+  }
+
+  .nav-links.is-open {
+    display: block;
+  }
+
+  .site-header--home {
+    position: relative;
+  }
+
+  .site-header--home .container {
+    flex-wrap: wrap;
+    align-items: flex-start;
+  }
+
+  .site-header--home nav {
+    width: 100%;
+  }
+
+  .site-header--home .nav-links {
+    background-color: white;
+    border-radius: 12px;
+    padding-block: 10px;
+  }
+
+  .site-header--home .nav-links a {
+    color: black;
+    text-align: right;
+  }
+
+  .site-header--home .nav-links .btn {
+    background: transparent;
+    color: #e2672f;
+  }
+
+  .hero-media {
+    width: 100%;
+  }
+}
+
 @media (max-width: 768px) {
   h1 {
     font-size: 40px;
@@ -780,6 +855,10 @@ img {
 
   .footer-grid {
     grid-template-columns: 1fr 1fr;
+  }
+
+  .playbook-grid {
+    grid-template-columns: 1fr;
   }
 }
 
