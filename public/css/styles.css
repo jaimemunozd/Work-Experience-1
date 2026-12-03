@@ -874,6 +874,10 @@ img {
   }
 }
 
+.honeypot {
+  display: none;
+}
+
 @media (max-width: 480px) {
   h1 {
     font-size: 34px;
