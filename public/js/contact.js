@@ -36,11 +36,6 @@ form.addEventListener("submit", async (event) => {
     return;
   }
 
-  if (Date.now() - tokenReceivedAt < 3000) {
-    statusEl.textContent = "Please wait a moment and try again.";
-    return;
-  }
-
   const button = form.querySelector('button[type="submit"]');
   button.disabled = true;
   statusEl.textContent = "";
